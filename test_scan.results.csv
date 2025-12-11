@@ -1,0 +1,19 @@
+host,port,open,http_status,title,server_header,cert_subject_cn,cert_notAfter,banner,fingerprint_tags,weak_tls
+scanme.nmap.org,80,true,200,Go ahead and ScanMe!,Apache/2.4.7 (Ubuntu),,,"HTTP/1.1 200 OK
+Date: Thu, 11 Dec 2025 17:29:49 GMT
+Server: Apache/2.4.7 (Ubuntu)
+Accept-Ranges: bytes
+Vary: Accept-Encoding
+Connection: close
+Content-Type: text/html",Server:Apache,
+pridnestrovie-tourism.com,443,true,503,FOXCLOUD datacenter solutions,nginx/1.18.0 (Ubuntu),unknown,unknown,"HTTP/1.1 400 Bad Request
+Server: nginx/1.18.0 (Ubuntu)
+Date: Thu, 11 Dec 2025 17:29:51 GMT
+Content-Type: text/html
+Content-Length: 264
+Connection: close",Server:Nginx,
+pridnestrovie-tourism.com,80,true,503,FOXCLOUD datacenter solutions,nginx/1.18.0 (Ubuntu),,,"HTTP/1.1 503 Service Temporarily Unavailable
+Server: nginx/1.18.0 (Ubuntu)
+Date: Thu, 11 Dec 2025 17:29:52 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: close",Server:Nginx,
