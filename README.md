@@ -56,3 +56,8 @@ Recon Tool is a Python-based command-line utility for efficient network reconnai
 - Web service identification on open ports.  
 - Comprehensive security assessments with detailed outputs.  
 
+## Reflection
+This project was pretty hard for me. The labs were okay, but putting everything together into one big tool took a lot of time.
+
+The hardest part was making the tool fast using threads (`concurrent.futures`). It kept crashing at first, and I had to fix many errors. Also, getting the HTML parsing to work without extra libraries was tricky. But now that it works, I feel like I understand network scanning much better
+
